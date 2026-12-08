@@ -38,7 +38,7 @@ To keep things clean and focused, this repository only covers **Easy** and **Med
 
 ## ⚖️ License & Usage Policy
 
-Copyright © 2026 [Your Name]. All rights reserved.
+Copyright © 2026 Yuetong Shi. All rights reserved.
 
 This repository is licensed under the **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/)**.
 

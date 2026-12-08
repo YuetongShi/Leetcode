@@ -32,7 +32,7 @@ To keep things clean and focused, this repository only covers **Easy** and **Med
 | # | Title | Solution | Topics | Time | Space |
 | :-: | :--- | :-: | :--- | :-: | :-: |
 | 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Code](./Medium/Add%20Two%20Numbers.py) | `Linked List` `Math` | $O(\max(m, n))$ | $O(\max(m, n))$ |
-| 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Code](./Medium/Longest%20Substring%20Without%20Repeating%20Characters.py) | `String` `Sliding Window` | $O(n^2)$ | $O(n)$ |
+| 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Code](./Medium/Longest%20Substring%20Without%20Repeating%20Characters.py) | `String` `Sliding Window` | $O(n)$ | $O(1)$ |
 
 ---
 

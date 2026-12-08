@@ -21,3 +21,27 @@ To keep things clean and focused, this repository only covers **Easy** and **Med
 │   └── 0003-longest-substring-without-repeating-characters.py
 └── README.md
 ```
+## 📝 Progress Tracker
+
+### 🟢 Easy
+| # | Title | Solution | Topics |
+| :-: | :--- | :-: | :--- |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Code](./Easy/0001-two-sum.py) | `Array` `Hash Table` |
+
+### 🟡 Medium
+| # | Title | Solution | Topics |
+| :-: | :--- | :-: | :--- |
+| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Code](./Medium/0002-add-two-numbers.py) | `Linked List` `Math` |
+| 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Code](./Medium/0003-longest-substring-without-repeating-characters.py) | `Hash Table` `Sliding Window` |
+
+---
+
+## ⚖️ License & Usage Policy
+
+Copyright © 2026 [Your Name]. All rights reserved.
+
+This repository is licensed under the **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/)**.
+
+* **Personal Study Only:** You are welcome to view, fork, and use these solutions for personal learning and interview preparation.
+* **No Commercial Use:** Commercial use, redistribution for profit, or inclusion in paid courses/platforms is strictly prohibited.
+* **Attribution:** If you reference or share any part of this repository, proper credit and a link back to this repo are required.

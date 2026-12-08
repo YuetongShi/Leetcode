@@ -11,28 +11,28 @@ Personal LeetCode repository. This space serves as a digital notebook to track m
 
 ## 📂 Repository Structure
 
-To keep things clean and focused, this repository only covers **Easy** and **Medium** problems (no Hard problems here 😅).
+To keep things clean and focused, this repository only covers **Easy** and **Medium** problems (no Hard problems here).
 
 ```text
 ├── Easy/
-│   └── 0001-two-sum.py
+│   └── Two Sum.py
 ├── Medium/
-│   ├── 0002-add-two-numbers.py
-│   └── 0003-longest-substring-without-repeating-characters.py
+│   ├── Add Two Numberss.py
+│   └── Longest Substring Without Repeating Characters.py
 └── README.md
 ```
 ## 📝 Progress Tracker
 
 ### 🟢 Easy
-| # | Title | Solution | Topics |
-| :-: | :--- | :-: | :--- |
-| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Code](./Easy/0001-two-sum.py) | `Array` `Hash Table` |
+| # | Title | Solution | Topics | Time | Space |
+| :-: | :--- | :-: | :--- | :-: | :-: |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Code](./Easy/Two%20Sum.py) | `Array` `Hash Table` | $O(n)$ | $O(n)$ |
 
 ### 🟡 Medium
-| # | Title | Solution | Topics |
-| :-: | :--- | :-: | :--- |
-| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Code](./Medium/0002-add-two-numbers.py) | `Linked List` `Math` |
-| 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Code](./Medium/0003-longest-substring-without-repeating-characters.py) | `Hash Table` `Sliding Window` |
+| # | Title | Solution | Topics | Time | Space |
+| :-: | :--- | :-: | :--- | :-: | :-: |
+| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Code](./Medium/Add%20Two%20Numbers.py) | `Linked List` `Math` | - | - |
+| 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Code](./Medium/Longest%20Substring%20Without%20Repeating%20Characters.py) | `Hash Table` `Sliding Window` | - | - |
 
 ---
 

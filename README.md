@@ -3,7 +3,7 @@
 Personal LeetCode repository. This space serves as a digital notebook to track my daily coding practice, algorithm thoughts, and problem-solving patterns.
 
 ![Language](https://img.shields.io/badge/Language-Python-blue?style=flat-square)
-![Solved](https://img.shields.io/badge/Problems%20Solved-3-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Problems%20Solved-4-brightgreen?style=flat-square)
 ![Focus](https://img.shields.io/badge/Difficulty-Easy%20%26%20Medium-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)
 
@@ -33,6 +33,7 @@ To keep things clean and focused, this repository only covers **Easy** and **Med
 | :-: | :--- | :-: | :--- | :-: | :-: |
 | 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Code](./Medium/Add%20Two%20Numbers.py) | `Linked List` `Math` | $O(\max(m, n))$ | $O(\max(m, n))$ |
 | 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Code](./Medium/Longest%20Substring%20Without%20Repeating%20Characters.py) | `String` `Sliding Window` | $O(n)$ | $O(1)$ |
+| 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Code](./Medium/Longest%20Palindromic%20Substring.py) | `String` `Two Pointers` | $O(n^2)$ | $O(1)$ |
 
 ---
 

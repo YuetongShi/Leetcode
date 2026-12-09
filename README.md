@@ -19,6 +19,7 @@ To keep things clean and focused, this repository only covers **Easy** and **Med
 ├── Medium/
 │   ├── Add Two Numberss.py
 │   └── Longest Substring Without Repeating Characters.py
+│   └── Longest Palindromic Substring.py
 └── README.md
 ```
 ## 📝 Progress Tracker
